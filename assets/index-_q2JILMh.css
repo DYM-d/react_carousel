@@ -1,0 +1,1 @@
+.Controls{display:flex;flex-direction:column;gap:10px}.Controls>div{display:flex;align-items:center;gap:10}.Carousel{height:150px;overflow:hidden;margin:0}.Carousel__list{display:flex;height:130px;margin:0;padding:0;list-style:none;gap:10px;transform:translate(0)}.Carousel__list li{flex-shrink:0}.Carousel__list li img{width:130px;height:130px}
